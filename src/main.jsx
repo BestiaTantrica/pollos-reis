@@ -12,7 +12,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
 // Registrar Service Worker para funcionamiento 100% offline (sin internet)
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch((err) => {
+    navigator.serviceWorker.register('./sw.js').catch((err) => {
       console.log('SW registration error:', err);
     });
   });

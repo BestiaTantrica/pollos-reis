@@ -1,9 +1,9 @@
-const CACHE_NAME = 'pollos-reis-v1';
+const CACHE_NAME = 'pollos-reis-v2';
 const ASSETS_TO_CACHE = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/chicken.svg'
+  './',
+  './index.html',
+  './manifest.json',
+  './chicken.svg'
 ];
 
 self.addEventListener('install', (event) => {
@@ -59,7 +59,7 @@ self.addEventListener('fetch', (event) => {
       }).catch(() => {
         // Si no hay red y era navegación, devolver la raíz en caché
         if (event.request.mode === 'navigate') {
-          return caches.match('/');
+          return caches.match('./');
         }
       });
     })
